@@ -12,7 +12,7 @@ import java.sql.Statement;
 public class MainEx03_update {
 	public static void main(String[] args) throws ClassNotFoundException, SQLException {
 		Class.forName("org.mariadb.jdbc.Driver");
-		Connection conn = DriverManager.getConnection("jdbc:mariadb://localhost:3306/gdjdb", "gduser", "4986");
+		Connection conn = DriverManager.getConnection("jdbc:mariadb://localhost:3306/gdjdb", "gduser", "your-password");
 		Statement stmt = conn.createStatement();
 		String sql = "insert into jdbctest1 values(1, '홍길동')";
 		int result = stmt.executeUpdate(sql);

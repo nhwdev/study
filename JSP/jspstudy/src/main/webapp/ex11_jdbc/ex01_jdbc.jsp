@@ -17,7 +17,7 @@
 	Class.forName("org.mariadb.jdbc.Driver");
 	// 2. DataBase(MariaDB)에 연결
 	// DriverManager.getConnection("jdbc:mariaDB://DB서버IP주소:포트번호/DB이름","사용자ID","PW");
-	Connection conn = DriverManager.getConnection("jdbc:mariadb://localhost:3306/gdjdb", "gduser", "4986");
+	Connection conn = DriverManager.getConnection("jdbc:mariadb://localhost:3306/gdjdb", "gduser", "your-password");
 	// 3. SQL구문을 전달 : statement → PreparedStatement 
 	PreparedStatement pstmt = conn.prepareStatement("select * from professor");
 	// 4. ResultSet pstmt.excuteQuery() : select 문장을 실행.

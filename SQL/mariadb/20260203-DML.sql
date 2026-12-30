@@ -271,7 +271,7 @@ CREATE USER nhw
 CREATE TABLE test1 (NO INT)
 
 -- 비밀번호 설정하기
-SET PASSWORD FOR 'nhw' = PASSWORD('4986')
+SET PASSWORD FOR 'nhw' = PASSWORD('your-password')
 
 -- 권한주기
 GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, ALTER, CREATE VIEW ON gdjdb.* TO 'nhw'@'%'

@@ -73,7 +73,7 @@ public class UserController {
 
         // ✅ 네이버 개발자 센터에서 발급받은 Client ID
         // 참고: https://developers.naver.com → 내 애플리케이션
-        String clientID = "0EA31YQT2my9OMMRgYlI";
+        String clientID = System.getenv("NAVER_CLIENT_ID");
 
         // ✅ 네이버가 로그인 완료 후 code, state를 넘겨줄 우리 서버 주소
         // 네이버 개발자 센터에 등록한 Callback URL과 반드시 동일해야 함
@@ -119,8 +119,8 @@ public class UserController {
         System.out.println("2.session.id=" + session.getId());
 
         // ✅ 네이버 개발자 센터(https://developers.naver.com)에서 발급받은 앱 정보
-        String clientID = "0EA31YQT2my9OMMRgYlI";
-        String clientSecret = "Q7VSuVV9Qz";
+        String clientID = System.getenv("NAVER_CLIENT_ID");
+        String clientSecret = System.getenv("NAVER_CLIENT_SECRET");
 
         // ✅ 네이버 개발자 센터에 등록한 Callback URL과 동일해야 함
         String redirectURI = URLEncoder.encode("YOUR_CALLBACK_URL", StandardCharsets.UTF_8);

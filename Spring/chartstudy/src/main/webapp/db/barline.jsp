@@ -9,7 +9,7 @@
 </head>
 <body>
 <sql:setDataSource var="conn" driver="org.mariadb.jdbc.Driver" url="jdbc:mariadb://localhost:3306/springdb" user="user"
-                   password="4986"/>
+                   password="your-password"/>
 <sql:query var="rs" dataSource="${conn}">
     SELECT writer, COUNT(*) cnt FROM board
     GROUP BY writer

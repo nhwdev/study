@@ -12,7 +12,7 @@ public class Exam01 {
     public static void main(String[] args) {
         String url = "jdbc:mariadb://localhost:3306/springdb"; // DB 정보에 맞게 수정
         String user = "user"; // DB 사용자
-        String password = "4986";
+        String password = "your-password";
 
         String selectSql = "SELECT userid, email FROM useraccount";
         String updateSql = "Update usercipher SET email = ? WHERE userid = ?";

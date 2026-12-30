@@ -10,7 +10,7 @@ public class Exam02 {
     public static void main(String[] args) throws IOException {
         String url = "jdbc:mariadb://localhost:3306/springdb"; // DB 정보에 맞게 수정
         String user = "user"; // DB 사용자
-        String password = "4986";
+        String password = "your-password";
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
         System.out.println("ID를 입력하세요.");
         String userId = br.readLine();

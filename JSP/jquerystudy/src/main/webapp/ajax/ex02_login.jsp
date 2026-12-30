@@ -4,7 +4,7 @@
 <%-- DataSource : DataBase와 연결 객체 --%>
 <sql:setDataSource var="conn" driver="org.mariadb.jdbc.Driver" 
     url="jdbc:mariadb://localhost:3306/jspdb"
-    user="user" password="4986" />
+    user="user" password="your-password" />
     <%-- query 실행. 결과: rs --%>
     <sql:query var="rs" dataSource="${conn}">
         select * from member where id=? and pass=?

@@ -22,8 +22,8 @@ public class MainEx01 {
 		// jdbc:mariadb://localhost:3306/gdjdb
 		// => 현재 컴퓨터의 3306포트에 mariadb의 gdjdb 데이터베이스 사용
 		// gduser : 사용자 ID
-		// 4986 : 사용자 PW
-		Connection conn = DriverManager.getConnection("jdbc:mariadb://localhost:3306/gdjdb", "gduser", "4986");
+		// your-password : 사용자 PW
+		Connection conn = DriverManager.getConnection("jdbc:mariadb://localhost:3306/gdjdb", "gduser", "your-password");
 		System.out.println("데이터베이스 연결 성공");
 		// 3. SQL 명령문 전달
 		Statement stmt = conn.createStatement();

@@ -16,7 +16,7 @@ public class Main02 {
     public static void main(String[] args) throws Exception {
         String url = "jdbc:mariadb://localhost:3306/springdb";
         String user = "user";
-        String password = "4986";
+        String password = "your-password";
         Connection conn = DriverManager.getConnection(url, user, password);
         PreparedStatement pstmt = conn.prepareStatement("SELECT password, username FROM usercipher WHERE userid=?");
         BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));

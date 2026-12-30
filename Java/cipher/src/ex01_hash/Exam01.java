@@ -39,7 +39,7 @@ public class Exam01 {
     public static  void main(String[] args) {
         String url = "jdbc:mariadb://localhost:3306/springdb"; // DB 정보에 맞게 수정
         String user = "user"; // DB 사용자
-        String password = "4986"; // DB 암호
+        String password = "your-password"; // DB 암호
 
         String selectSql = "SELECT userid, password FROM useraccount";
         String insertSql = "INSERT INTO usercipher (userid, password) VALUES (?, ?)";

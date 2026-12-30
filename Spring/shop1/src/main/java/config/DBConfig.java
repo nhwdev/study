@@ -25,7 +25,7 @@ public class DBConfig {
             ds.setDriverClass("org.mariadb.jdbc.Driver");
             ds.setJdbcUrl("jdbc:mariadb://localhost:3306/springdb");
             ds.setUser("user");
-            ds.setPassword("4986");
+            ds.setPassword("your-password");
             ds.setMaxPoolSize(20); // 최대 객체의 갯수
             ds.setMinPoolSize(3); // 최소 객체의 갯수
             ds.setInitialPoolSize(5); // 초기 연결 객체의 갯수

@@ -13,7 +13,7 @@ import java.sql.SQLException;
 public class Exam01 {
 	public static void main(String[] args) throws ClassNotFoundException, SQLException {
 		Class.forName("org.mariadb.jdbc.Driver");
-		Connection conn = DriverManager.getConnection("jdbc:mariadb://localhost:3306/gdjdb", "gduser", "4986");
+		Connection conn = DriverManager.getConnection("jdbc:mariadb://localhost:3306/gdjdb", "gduser", "your-password");
 		// Statement > PreparedStatement : SQL구문실행객체
 		PreparedStatement pstmt1 = conn.prepareStatement // 중복이 없는 NULL이 아닌 "deptno"의 값을 호출
 		("select distinct deptno from professor where deptno is not null");

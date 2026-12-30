@@ -4,7 +4,7 @@
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 <sql:setDataSource var="conn" driver="org.mariadb.jdbc.Driver" 
 url="jdbc:mariadb://localhost:3306/jspdb"
-user="user" password="4986" />
+user="user" password="your-password" />
 <sql:query var="rs" dataSource="${conn}">
     select * from member where id=?
     <sql:param>${param.id}</sql:param>

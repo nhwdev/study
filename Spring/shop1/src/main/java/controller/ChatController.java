@@ -27,8 +27,8 @@ public class ChatController {
     @PostMapping("naversearch")
     @ResponseBody // view 없이 직접 데이터를 클라이언트로 전송
     public JSONObject naversearch(String data, Integer display, Integer start, String type) {
-        String clientID = "0EA31YQT2my9OMMRgYlI";
-        String clientSecret = "Q7VSuVV9Qz";
+        String clientID = System.getenv("NAVER_CLIENT_ID");
+        String clientSecret = System.getenv("NAVER_CLIENT_SECRET");
         StringBuilder json = new StringBuilder();
         /*
          * 100건의 데이터가 존재 :
